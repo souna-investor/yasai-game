@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>野菜パズル</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div id="game-container">
+    <div id="ui-layer">
+      <div id="next-vegetable">
+        <span class="label">NEXT</span>
+        <div id="next-preview"></div>
+      </div>
+      <div id="score-container">
+        <span class="label">SCORE</span>
+        <div id="score">0</div>
+      </div>
+    </div>
+    <div id="canvas-container"></div>
+    <div id="game-over" class="hidden">
+      <h1>GAME OVER</h1>
+      <p>スコア: <span id="final-score">0</span></p>
+      <button id="restart-btn">もう一度プレイ</button>
+    </div>
+    <div id="game-clear" class="hidden">
+      <h1>GAME CLEAR!</h1>
+      <p>トマトを2つ収穫しました！</p>
+      <p>スコア: <span id="clear-score">0</span></p>
+      <button id="clear-restart-btn">もう一度プレイ</button>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
